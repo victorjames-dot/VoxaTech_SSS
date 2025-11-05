@@ -1,0 +1,7 @@
+/
+├── index.html
+├── style.css
+├── README.md
+└── images/
+      ├── logo.png            # <--- Add your logo image here
+      └── victor-james.png    # <--- Optional: your photo here
